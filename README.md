@@ -41,6 +41,19 @@ These pushes run the tap's existing `tests.yml` workflow.
 
 ## Development
 
+If Bundler fails to start during a local tap check on Linux, run `brew config`.
+When Homebrew selected the system Ruby, install and select Homebrew's
+portable Ruby in the shell that will run the check.
+
+```sh
+export HOMEBREW_FORCE_VENDOR_RUBY=1
+brew vendor-install ruby
+brew config
+```
+
+Confirm `brew config` reports Homebrew's portable Ruby. The
+[tap test workflow](.github/workflows/tests.yml) runs the hosted checks.
+
 To run the tap syntax checks locally:
 
 ```sh
