@@ -40,8 +40,8 @@ brew config
 Confirm `brew config` reports Homebrew's portable Ruby. The
 [tap test workflow](.github/workflows/tests.yml) runs the hosted checks.
 
-To run the tap syntax checks locally:
+After tapping `wyrd-company/tools`, run its syntax checks locally:
 
 ```sh
-brew test-bot --only-tap-syntax
+brew test-bot --only-tap-syntax --tap=wyrd-company/tools
 ```
