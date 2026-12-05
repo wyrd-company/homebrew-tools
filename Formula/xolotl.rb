@@ -2,7 +2,6 @@ class Xolotl < Formula
   desc "LLM subscription proxy and AI gateway backed by OpenBao"
   homepage "https://github.com/wyrd-company/xolotl"
   url "https://github.com/wyrd-company/xolotl/releases/download/0.7.0/xolotl-0.7.0-aarch64-apple-darwin.tar.gz"
-  version "0.7.0"
   sha256 "6601d0214f5e856a31a6561ec6762b680c6b1dc641bd39057cb2bcd882faf4ac"
   license "Apache-2.0"
 

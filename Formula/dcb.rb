@@ -3,7 +3,6 @@
 class Dcb < Formula
   desc "Build and run development containers"
   homepage "https://github.com/wyrd-company/devcontainer-builder"
-  version "0.3.1"
   license "MIT"
   on_macos do
     on_intel do

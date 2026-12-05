@@ -2,7 +2,6 @@ class Beholder < Formula
   desc "Structural code index: symbols, complexity, and change-scoped risk"
   homepage "https://github.com/wyrd-company/beholder"
   url "https://github.com/wyrd-company/beholder/releases/download/0.1.1/beholder-macos-arm64.tar.gz"
-  version "0.1.1"
   sha256 "dc7c66880c769412c74532ee95e17740511e87ce7786eac071b62b2a3183120f"
   license "Apache-2.0"
 

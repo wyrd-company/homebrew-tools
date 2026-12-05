@@ -1,7 +1,6 @@
 class Deck < Formula
   desc "Discord conversations for agents through a secret-holding service"
   homepage "https://github.com/wyrd-company/deck"
-  version "0.1.3"
   license "Apache-2.0"
   on_macos do
     on_arm do
