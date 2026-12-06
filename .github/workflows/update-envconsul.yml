@@ -22,10 +22,11 @@ jobs:
         uses: Homebrew/actions/setup-homebrew@1f8e202ffddf94def7f42f6fa3a482e821489f9c
 
       - name: Checkout tap
-        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           ref: main
           ssh-key: ${{ secrets.FORMULAE_PUBLISH_KEY }}
+          persist-credentials: true # The commit and push step uses this SSH key.
 
       - name: Update formula from verified release binaries
         env:
