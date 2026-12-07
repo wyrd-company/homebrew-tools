@@ -2,7 +2,6 @@ class Intentional < Formula
   desc "Intent-driven polyglot release and versioning tool"
   homepage "https://github.com/wyrd-company/intentional"
   url "https://github.com/wyrd-company/intentional/releases/download/0.6.1/intentional-macos-arm64.tar.gz"
-  version "0.6.1"
   sha256 "4263fc33b0eaebbf75142e66f462a9b7ba63acad849728a82afb92ec9a2fcc06"
   license "Apache-2.0"
 
