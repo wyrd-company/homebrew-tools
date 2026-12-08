@@ -4,8 +4,8 @@
 class T3c < Formula
   desc "Run T3 Code conversations from the terminal and automation"
   homepage "https://github.com/wyrd-company/t3code-client"
-  url "https://registry.npmjs.org/@wyrd-company/t3code-cli/-/t3code-cli-0.3.0.tgz"
-  sha256 "8e183319093f85b729d583286aefe6fd123e94f213115dc3128caea8fb84633a"
+  url "https://registry.npmjs.org/@wyrd-company/t3code-cli/-/t3code-cli-0.3.1.tgz"
+  sha256 "33b7b1517ab87a8f5ad76f8179d5d6653936f3fe8bef7f1a5e0cd9b4aad48d00"
   license "MIT"
 
   depends_on "node"
