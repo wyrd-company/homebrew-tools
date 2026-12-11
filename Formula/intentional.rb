@@ -1,8 +1,9 @@
 class Intentional < Formula
   desc "Intent-driven polyglot release and versioning tool"
-  homepage "https://github.com/wyrd-company/intentional"
-  url "https://github.com/wyrd-company/intentional/releases/download/0.6.1/intentional-macos-arm64.tar.gz"
-  sha256 "4263fc33b0eaebbf75142e66f462a9b7ba63acad849728a82afb92ec9a2fcc06"
+  homepage "https://github.com/wyrd-company/intentional-cli"
+  url "https://github.com/wyrd-company/intentional-cli/releases/download/0.6.3/intentional-macos-arm64.tar.gz"
+  version "0.6.3"
+  sha256 "ad9ae8d361741119a6230e30f37f6c4628640895ce950e10c4994c32b376c149"
   license "Apache-2.0"
 
   on_macos do
@@ -11,13 +12,13 @@ class Intentional < Formula
 
   on_linux do
     on_arm do
-      url "https://github.com/wyrd-company/intentional/releases/download/0.6.1/intentional-linux-arm64.tar.gz"
-      sha256 "2121a202e68693c097c13a9acaf9e9e200e029079128099d4e09efa90c0b7a60"
+      url "https://github.com/wyrd-company/intentional-cli/releases/download/0.6.3/intentional-linux-arm64.tar.gz"
+      sha256 "2729ed2ede1cace65294180f45a64d5f1a49770c2d37302f855eb1a6d72281fd"
     end
 
     on_intel do
-      url "https://github.com/wyrd-company/intentional/releases/download/0.6.1/intentional-linux-x86_64.tar.gz"
-      sha256 "ead02e794b0c51558ec6df920abba436d457b155b3639cbb8501910a7ed6b30c"
+      url "https://github.com/wyrd-company/intentional-cli/releases/download/0.6.3/intentional-linux-x86_64.tar.gz"
+      sha256 "52d5217eabdc2963bccdf80d54e4b939e21d8bf572eff4d29a7fcb180a9af48d"
     end
   end
 
