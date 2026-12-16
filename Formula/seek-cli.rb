@@ -4,25 +4,25 @@ class SeekCli < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/wyrd-company/seek-cli/releases/download/0.4.0/seek-macos-arm64.tar.gz"
-      sha256 "b8d7e8880cc26bb50893cb736ba6586b6b378ed1bb8af5467612dc24860c1b31"
+      url "https://github.com/wyrd-company/seek-cli/releases/download/0.4.1/seek-macos-arm64.tar.gz"
+      sha256 "0a44f5f5caf1d449060c9c7f538e45c3f658a3f7e0146dc9babd351edef9e933"
     end
 
     on_intel do
-      url "https://github.com/wyrd-company/seek-cli/releases/download/0.4.0/seek-macos-x86_64.tar.gz"
-      sha256 "47de2bb296d9d6b5e77c6a4b71aad415ce706f773bc419a8d66186f6246d38e6"
+      url "https://github.com/wyrd-company/seek-cli/releases/download/0.4.1/seek-macos-x86_64.tar.gz"
+      sha256 "84f84d4b6b991642da94087d34382629eb72abacecb7b3b288863e1467d53071"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/wyrd-company/seek-cli/releases/download/0.4.0/seek-linux-arm64.tar.gz"
-      sha256 "01711c8406867818d426b7583966a89ba371fef66d276b888db750cf355865e9"
+      url "https://github.com/wyrd-company/seek-cli/releases/download/0.4.1/seek-linux-arm64.tar.gz"
+      sha256 "ba3eb243efd754b79339e7ae0de87a464c0b32cde80452812b5208e3b5a50c44"
     end
 
     on_intel do
-      url "https://github.com/wyrd-company/seek-cli/releases/download/0.4.0/seek-linux-x86_64.tar.gz"
-      sha256 "45512cebd57488f03c0b61b769f3fb664acef6edf8bd5eb71a0114c1d9bb6125"
+      url "https://github.com/wyrd-company/seek-cli/releases/download/0.4.1/seek-linux-x86_64.tar.gz"
+      sha256 "5348449124be395f0dbce40a258f6764275fe08622948458e824d4801548252a"
     end
   end
 
