@@ -4,23 +4,23 @@ class Gitpr < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/wyrd-company/gitpr/releases/download/0.4.2/gitpr_0.4.2_darwin_arm64.tar.gz"
-      sha256 "445c0b082d0eea88be8ee67999ab500dc0095c0ee463efd0c8017d9cbf533c88"
+      url "https://github.com/wyrd-company/gitpr/releases/download/0.5.0/gitpr_0.5.0_darwin_arm64.tar.gz"
+      sha256 "46381f16c63795a5a89696b26f3a1a05c2cdc43cc3c3d8a380a243ec1590cb44"
     end
     on_intel do
-      url "https://github.com/wyrd-company/gitpr/releases/download/0.4.2/gitpr_0.4.2_darwin_x86_64.tar.gz"
-      sha256 "e70a93ed28e7769ef1385cf8b5c6e757f85c895d00137b70df66be6fa6542ee9"
+      url "https://github.com/wyrd-company/gitpr/releases/download/0.5.0/gitpr_0.5.0_darwin_x86_64.tar.gz"
+      sha256 "874469412fe03393a89e2aae786b35ff622f752ccbd2352fc7f66f9ce68ed9e7"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/wyrd-company/gitpr/releases/download/0.4.2/gitpr_0.4.2_linux_arm64.tar.gz"
-      sha256 "f73c4d3a62c6363fc9b570ecc22e3deb69b029c59f92bc2a33a046c7946da444"
+      url "https://github.com/wyrd-company/gitpr/releases/download/0.5.0/gitpr_0.5.0_linux_arm64.tar.gz"
+      sha256 "7ca9b19cb698f259af7442e23c87900acd04e2f66b53699525e9b50cdc579df1"
     end
     on_intel do
-      url "https://github.com/wyrd-company/gitpr/releases/download/0.4.2/gitpr_0.4.2_linux_x86_64.tar.gz"
-      sha256 "6aedbeb9874954ed5762a309ca456f5c451b05f4e6f8ec60fafc3def904d0832"
+      url "https://github.com/wyrd-company/gitpr/releases/download/0.5.0/gitpr_0.5.0_linux_x86_64.tar.gz"
+      sha256 "cb86a09eee16188c49a4907dca07b8274efbd009b2e60b163057fe7e00084fc1"
     end
   end
 
