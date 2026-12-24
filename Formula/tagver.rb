@@ -1,8 +1,9 @@
 class Tagver < Formula
   desc "Command-line tool for minimalistic versioning using Git tags"
   homepage "https://github.com/wyrd-company/tagver"
-  url "https://github.com/wyrd-company/tagver/releases/download/0.1.7/tagver-macos-arm64.tar.gz"
-  sha256 "d81f4c73a602007e0944b60219470b0b3b760867d4209a53de893fcc3e020d3a"
+  url "https://github.com/wyrd-company/tagver/releases/download/0.1.8/tagver-macos-arm64.tar.gz"
+  version "0.1.8"
+  sha256 "49f631a51d7c0ad6e29169c9f7bfe2a1a37e9db34aa9a295dba4e6c432c1d181"
   license "Apache-2.0"
 
   on_macos do
@@ -11,13 +12,13 @@ class Tagver < Formula
 
   on_linux do
     on_arm do
-      url "https://github.com/wyrd-company/tagver/releases/download/0.1.7/tagver-linux-arm64.tar.gz"
-      sha256 "29abb481b62a29f1ea6442ea53bdfffda0c9ea55daa71487eff23bd44632b4f4"
+      url "https://github.com/wyrd-company/tagver/releases/download/0.1.8/tagver-linux-arm64.tar.gz"
+      sha256 "fbc10def8cc7b9de3248d6855c2228ac2b66a938f6f6c596b7828921927fbaba"
     end
 
     on_intel do
-      url "https://github.com/wyrd-company/tagver/releases/download/0.1.7/tagver-linux-x86_64.tar.gz"
-      sha256 "61a01103b4cc5fa1672dc15a04c90f09ebbc0bff0f8e023b7db163a3281a59a8"
+      url "https://github.com/wyrd-company/tagver/releases/download/0.1.8/tagver-linux-x86_64.tar.gz"
+      sha256 "2c0aa5e835f2fc5f80d9fc1fe3b730d2ab9ec86142ed2a1a8c691da0e69e0417"
     end
   end
 
