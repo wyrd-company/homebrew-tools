@@ -1,8 +1,8 @@
 class Kynes < Formula
   desc "Signed authority that operators grant to agents, who verify and delegate it"
   homepage "https://github.com/wyrd-company/kynes"
-  url "https://github.com/wyrd-company/kynes/releases/download/0.1.3/kynes-0.1.3-aarch64-apple-darwin.tar.gz"
-  sha256 "79f7731a8ac369b4c232ef8621de15f303e76ee248a3d923c830f182f612587c"
+  url "https://github.com/wyrd-company/kynes/releases/download/0.1.4/kynes-0.1.4-aarch64-apple-darwin.tar.gz"
+  sha256 "f14b53edee36104b694e4dbe05187d7a127d9d94314247573eddcd9a0ec4f265"
   license "Apache-2.0"
 
   on_macos do
@@ -11,13 +11,13 @@ class Kynes < Formula
 
   on_linux do
     on_arm do
-      url "https://github.com/wyrd-company/kynes/releases/download/0.1.3/kynes-0.1.3-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "072d9a527897d5ffcb9eee9a3c9e8d135f44c3847d106bcd0017c41f62ed85af"
+      url "https://github.com/wyrd-company/kynes/releases/download/0.1.4/kynes-0.1.4-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "48eab973ce67ee5355bf9626ba51c89f8a4df18924f3a72d0ef9df28b33a5257"
     end
 
     on_intel do
-      url "https://github.com/wyrd-company/kynes/releases/download/0.1.3/kynes-0.1.3-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "4d24cbe81c70088e32ca520b8014e18429f726165aa90bf9aeca7e19f69159d3"
+      url "https://github.com/wyrd-company/kynes/releases/download/0.1.4/kynes-0.1.4-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "19b69d6c150d794f327168c9d1aa4ce0864406f50801a273bd1eb5f4aa927e60"
     end
   end
 
