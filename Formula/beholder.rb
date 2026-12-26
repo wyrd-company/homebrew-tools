@@ -1,9 +1,9 @@
 class Beholder < Formula
   desc "Structural code index: symbols, complexity, and change-scoped risk"
   homepage "https://github.com/wyrd-company/beholder"
-  url "https://github.com/wyrd-company/beholder/releases/download/0.2.1/beholder-macos-arm64.tar.gz"
-  version "0.2.1"
-  sha256 "41b4c56769274bf050005dde9916fba295478edc28a2a433cccb2082d8ce2c82"
+  url "https://github.com/wyrd-company/beholder/releases/download/0.2.2/beholder-macos-arm64.tar.gz"
+  version "0.2.2"
+  sha256 "950fe8aafcd5ee7856a6689d8e90b9e413314d2246e699ab641582a721808a15"
   license "Apache-2.0"
 
   on_macos do
@@ -12,13 +12,13 @@ class Beholder < Formula
 
   on_linux do
     on_arm do
-      url "https://github.com/wyrd-company/beholder/releases/download/0.2.1/beholder-linux-arm64.tar.gz"
-      sha256 "3c47751e2ea5ef375a2dbca158d34b2a9674f3fd36c72991dd058d369dbabe81"
+      url "https://github.com/wyrd-company/beholder/releases/download/0.2.2/beholder-linux-arm64.tar.gz"
+      sha256 "ac030678b7d8a954e550e98e21f2e70501f3ebdcff7c1c10286ea6007972ae13"
     end
 
     on_intel do
-      url "https://github.com/wyrd-company/beholder/releases/download/0.2.1/beholder-linux-x86_64.tar.gz"
-      sha256 "ea7e354a46a009638b1ac556e311cbd4cf23f213471bd7143abf898140623636"
+      url "https://github.com/wyrd-company/beholder/releases/download/0.2.2/beholder-linux-x86_64.tar.gz"
+      sha256 "f8012cde3c00d977a5703a4e3d09c9a3729455cdd5574c2202d2c13df8f2cd00"
     end
   end
 
