@@ -6,22 +6,22 @@ class Dcb < Formula
   license "MIT"
   on_macos do
     on_intel do
-      url "https://github.com/wyrd-company/devcontainer-builder/releases/download/0.3.1/dcb_0.3.1_darwin_x86_64.tar.gz"
-      sha256 "9cfc72a43fd54956d05163e87293ee7250845bf89dcdf6b1f622853dee92f653"
+      url "https://github.com/wyrd-company/devcontainer-builder/releases/download/0.4.0/dcb_0.4.0_darwin_x86_64.tar.gz"
+      sha256 "8c82e83db09ef2efaa611dc0e68eb7103aa67cfa13aa99b149594316a27d8419"
     end
     on_arm do
-      url "https://github.com/wyrd-company/devcontainer-builder/releases/download/0.3.1/dcb_0.3.1_darwin_aarch64.tar.gz"
-      sha256 "584f94625a7c833e49677b20c8c1fd3035b148bd6ffe556a05b78a71a1632456"
+      url "https://github.com/wyrd-company/devcontainer-builder/releases/download/0.4.0/dcb_0.4.0_darwin_aarch64.tar.gz"
+      sha256 "3ad7a58faef417b7904ba0c46c89798be734def8f2164820f5d81292d2541424"
     end
   end
   on_linux do
     on_intel do
-      url "https://github.com/wyrd-company/devcontainer-builder/releases/download/0.3.1/dcb_0.3.1_linux_x86_64.tar.gz"
-      sha256 "93a239fb40c22cadf694cb37138aa81453b04bec2b8afec8ddceee8c24fb835c"
+      url "https://github.com/wyrd-company/devcontainer-builder/releases/download/0.4.0/dcb_0.4.0_linux_x86_64.tar.gz"
+      sha256 "d28b55ed84336f7877f58df5e76891367071154d9d7988e7960058a71d9d1868"
     end
     on_arm do
-      url "https://github.com/wyrd-company/devcontainer-builder/releases/download/0.3.1/dcb_0.3.1_linux_aarch64.tar.gz"
-      sha256 "b0803673ed5bb955c0c59ecdbe4c3b6a468f4d83d75fe6849aba5337f0bf5dc2"
+      url "https://github.com/wyrd-company/devcontainer-builder/releases/download/0.4.0/dcb_0.4.0_linux_aarch64.tar.gz"
+      sha256 "6e9ddb088713676ec2d026c9965688ae3b674c792b6968861def6d8e0a49bae6"
     end
   end
   def install
