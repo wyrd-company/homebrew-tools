@@ -6,8 +6,8 @@ class Dcb < Formula
   license "MIT"
   on_macos do
     on_intel do
-      url "https://github.com/wyrd-company/devcontainer-builder/archive/refs/tags/0.5.0.tar.gz"
-      sha256 "3e96a83969f80600a9d35b45461de29442fd2668e3bb73c905b6fff966932ba2"
+      url "https://github.com/wyrd-company/devcontainer-builder/releases/download/0.4.0/dcb_0.4.0_darwin_x86_64.tar.gz"
+      sha256 "8c82e83db09ef2efaa611dc0e68eb7103aa67cfa13aa99b149594316a27d8419"
     end
     on_arm do
       url "https://github.com/wyrd-company/devcontainer-builder/releases/download/0.4.0/dcb_0.4.0_darwin_aarch64.tar.gz"
