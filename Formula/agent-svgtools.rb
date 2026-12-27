@@ -6,23 +6,23 @@ class AgentSvgtools < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/wyrd-company/agent-svgtools/releases/download/0.2.3/agent-svgtools-0.2.3-aarch64-apple-darwin.tar.gz"
-      sha256 "264de5dd800d9d683f8068a60693dbd32b5aeed0bfd51714ca95bd63b1c47356"
+      url "https://github.com/wyrd-company/agent-svgtools/releases/download/0.2.4/agent-svgtools-0.2.4-aarch64-apple-darwin.tar.gz"
+      sha256 "399d354466173227d971141a58576418c92c73d4a5b15f01c8b34bc7deff3e4a"
     end
     on_intel do
-      url "https://github.com/wyrd-company/agent-svgtools/releases/download/0.2.3/agent-svgtools-0.2.3-x86_64-apple-darwin.tar.gz"
-      sha256 "b1584fabdaa1c671280913f28129ee97b2c84b666ce2d2809198d7d99fa497a1"
+      url "https://github.com/wyrd-company/agent-svgtools/releases/download/0.2.4/agent-svgtools-0.2.4-x86_64-apple-darwin.tar.gz"
+      sha256 "250d7aa2433211792574596be288dc15e88b083982148c2578f20ed273d551ae"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/wyrd-company/agent-svgtools/releases/download/0.2.3/agent-svgtools-0.2.3-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "01a384eb4dbfa2e32bcaadf4ced08b783892991a7d64876864f8f277e21c32c5"
+      url "https://github.com/wyrd-company/agent-svgtools/releases/download/0.2.4/agent-svgtools-0.2.4-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "203176873911f2feb0e04f5e30f77230c2d212bfd659c8223f3e5fc1f1d3f5da"
     end
     on_intel do
-      url "https://github.com/wyrd-company/agent-svgtools/releases/download/0.2.3/agent-svgtools-0.2.3-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "c83a1a7c2085fef88d67b11e6704323808bbdc253b46c6535d735b3631080668"
+      url "https://github.com/wyrd-company/agent-svgtools/releases/download/0.2.4/agent-svgtools-0.2.4-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "b012fa0cfb9f6105aaa0f6972bbcdfa4c6b364cdf2448e384ee3e0ceca9218df"
     end
   end
 
