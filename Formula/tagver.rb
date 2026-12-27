@@ -2,7 +2,6 @@ class Tagver < Formula
   desc "Command-line tool for minimalistic versioning using Git tags"
   homepage "https://github.com/wyrd-company/tagver"
   url "https://github.com/wyrd-company/tagver/releases/download/0.1.8/tagver-macos-arm64.tar.gz"
-  version "0.1.8"
   sha256 "49f631a51d7c0ad6e29169c9f7bfe2a1a37e9db34aa9a295dba4e6c432c1d181"
   license "Apache-2.0"
 
