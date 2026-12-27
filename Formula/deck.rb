@@ -1,25 +1,26 @@
 class Deck < Formula
   desc "Discord conversations for agents through a secret-holding service"
   homepage "https://github.com/wyrd-company/deck"
+  version "0.1.4"
   license "Apache-2.0"
   on_macos do
     on_arm do
-      url "https://github.com/wyrd-company/deck/releases/download/0.1.3/deck_0.1.3_darwin_aarch64.tar.gz"
-      sha256 "20a8d572cf040d540abc0559697e77e6e06ab65d7e50487e600ecb66ed49631d"
+      url "https://github.com/wyrd-company/deck/releases/download/0.1.4/deck_0.1.4_darwin_aarch64.tar.gz"
+      sha256 "0f70217e52d8afbc16e25786ec5b3f93524fd3c513436e2f620bd97d5d5af949"
     end
     on_intel do
-      url "https://github.com/wyrd-company/deck/releases/download/0.1.3/deck_0.1.3_darwin_x86_64.tar.gz"
-      sha256 "28513c0a0b5b95e2820471a6e527f9b2d6e721c04e131491122c50abd89b7c0b"
+      url "https://github.com/wyrd-company/deck/releases/download/0.1.4/deck_0.1.4_darwin_x86_64.tar.gz"
+      sha256 "913fefd69a1633183b3d8f213fbe838c88fd1debf5bad4ea8094b5be4647dbbd"
     end
   end
   on_linux do
     on_arm do
-      url "https://github.com/wyrd-company/deck/releases/download/0.1.3/deck_0.1.3_linux_aarch64.tar.gz"
-      sha256 "9eb075fe33168fba27f4825d25ae429c08309a5f4dfcc57148b714e7dfc6fc7a"
+      url "https://github.com/wyrd-company/deck/releases/download/0.1.4/deck_0.1.4_linux_aarch64.tar.gz"
+      sha256 "bbfe2d8f9472e51c59614760bbfff879baf0970fed036ba6f3789c12faf28e7c"
     end
     on_intel do
-      url "https://github.com/wyrd-company/deck/releases/download/0.1.3/deck_0.1.3_linux_x86_64.tar.gz"
-      sha256 "13e2677e80603c9ce73304708665ddaaf24f43d977ccd48549528f064da2bc48"
+      url "https://github.com/wyrd-company/deck/releases/download/0.1.4/deck_0.1.4_linux_x86_64.tar.gz"
+      sha256 "6342d88f87c9cd8348210a977b3ad4912a833944c068ee15f8f41f0653fe072d"
     end
   end
   def install
