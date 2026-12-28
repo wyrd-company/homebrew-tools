@@ -1,8 +1,8 @@
 class Xolotl < Formula
   desc "LLM subscription proxy and AI gateway backed by OpenBao"
   homepage "https://github.com/wyrd-company/xolotl"
-  url "https://github.com/wyrd-company/xolotl/releases/download/0.9.0/xolotl-0.9.0-aarch64-apple-darwin.tar.gz"
-  sha256 "9c29ed5e9934220582aebbd8b82f7fdc4e34d7f91a7dc2e6084d7822c345840b"
+  url "https://github.com/wyrd-company/xolotl/releases/download/0.9.1/xolotl-0.9.1-aarch64-apple-darwin.tar.gz"
+  sha256 "b2ac74dc3011f4ce977a9d3e4a4afdd0461aa3fb9764975acdf35fcd253cd36b"
   license "Apache-2.0"
 
   on_macos do
@@ -11,13 +11,13 @@ class Xolotl < Formula
 
   on_linux do
     on_arm do
-      url "https://github.com/wyrd-company/xolotl/releases/download/0.9.0/xolotl-0.9.0-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "84b33729e27758ba8c1fdddc6c873251c225358b91b5df7efd4e68b5813ecaf6"
+      url "https://github.com/wyrd-company/xolotl/releases/download/0.9.1/xolotl-0.9.1-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "d622c70713eb392dc9899a1c4593dc918c66fae89176f5c781b7852a46f1c84c"
     end
 
     on_intel do
-      url "https://github.com/wyrd-company/xolotl/releases/download/0.9.0/xolotl-0.9.0-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "0bdb83476946d7391501f7094e99d88de3e7e9622366f9037ee84472c5ba1c57"
+      url "https://github.com/wyrd-company/xolotl/releases/download/0.9.1/xolotl-0.9.1-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "e46b5b673dc4ab2c6f666726d7cd46d6a3e93a4c76978a5809306acea2643c1e"
     end
   end
 
