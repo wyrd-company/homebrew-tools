@@ -5,23 +5,23 @@ class Toha < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/wyrd-company/toha/releases/download/0.6.3/toha_0.6.3_macos_aarch64.tar.gz"
-      sha256 "7891a868f6d395a5062e471b5c8e8092b6b0c54d87bf8949327e1edcb01b0e8c"
+      url "https://github.com/wyrd-company/toha/releases/download/0.6.4/toha_0.6.4_macos_aarch64.tar.gz"
+      sha256 "eb6c0322d6b8869f93b6d5f65498072d6676130fba2d5db793cda9edaf5dca82"
     end
     on_intel do
-      url "https://github.com/wyrd-company/toha/releases/download/0.6.3/toha_0.6.3_macos_x86_64.tar.gz"
-      sha256 "b5a6f5c38b2b548250c303f08c4256a81109fcba98c0d302ddfa37fb2041c99a"
+      url "https://github.com/wyrd-company/toha/releases/download/0.6.4/toha_0.6.4_macos_x86_64.tar.gz"
+      sha256 "0cd25e55c1d7be361c974e48600f1142699c8f69553ae15fead65552483e318e"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/wyrd-company/toha/releases/download/0.6.3/toha_0.6.3_linux_aarch64.tar.gz"
-      sha256 "d90cfddbafafb1b4cc55e8060143d92e84d27773b2efee7850ad93988e0bf548"
+      url "https://github.com/wyrd-company/toha/releases/download/0.6.4/toha_0.6.4_linux_aarch64.tar.gz"
+      sha256 "f83cd9c641458ba09b882ff72f4775883255358048dac5e43d5bf668eaf11546"
     end
     on_intel do
-      url "https://github.com/wyrd-company/toha/releases/download/0.6.3/toha_0.6.3_linux_x86_64.tar.gz"
-      sha256 "5a6a34bd72b95770359400f740a8fb79ecf5aa4ccdaf6f5df40f0fe2baef2347"
+      url "https://github.com/wyrd-company/toha/releases/download/0.6.4/toha_0.6.4_linux_x86_64.tar.gz"
+      sha256 "b8da6e389a25577ebc3e01b58fd3a27404eee02f77f5cafaf283a04ad384be01"
     end
   end
 
